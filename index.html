@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boulangerie Idle</title><link rel="stylesheet" href="style.css">
+</head><body>
+<main class="game">
+<header><div><p class="eyebrow">TON PETIT COMMERCE</p><h1>🥐 Boulangerie Idle</h1></div><button id="reset" class="reset" title="Recommencer">↻</button></header>
+<section class="hero"><div class="shop">🏠</div><div><h2>La Mie Dorée</h2><p>Une petite boulangerie, de grandes ambitions.</p></div></section>
+<section class="stats"><article><span>💰 Trésorerie</span><strong id="money">0 €</strong></article><article><span>🥖 Pains vendus</span><strong id="sold">0</strong></article><article><span>⚡ Production</span><strong id="rate">0 / sec</strong></article></section>
+<section class="columns"><div class="panel oven-panel"><h2>Au fournil</h2><div class="bread" id="bread">🥖</div><p class="hint">Clique pour cuire et vendre un pain !</p><button id="bake" class="primary">Cuire un pain <span>+1 €</span></button><div class="progress"><i id="progress"></i></div><p class="small">La production automatique travaille pour toi.</p></div>
+<div class="panel"><div class="panel-title"><h2>Améliorations</h2><span class="tag">BOUTIQUE</span></div><div id="upgrades"></div></div></section>
+<footer>Ta boulangerie sauvegarde automatiquement sur cet ordinateur. <span id="saved">● Sauvegardé</span></footer>
+</main><script src="game.js"></script></body></html>
