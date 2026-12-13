@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Boulangerie Idle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">🥐</span><div><h1>Le Fournil Doré</h1><p>BOULANGERIE IDLE</p></div></div>
+      <div class="top-stats"><span>☀️ <b id="day">Jour 1</b></span><span>⭐ <b id="level">Niveau 1</b></span></div>
+    </header>
+    <main>
+      <section class="hero panel">
+        <div class="hero-copy"><span class="eyebrow">LA FOURNÉE DU JOUR</span><h2>Le bon pain,<br><em>ça se mérite.</em></h2><p>Fais grandir ton petit fournil et régale tout le quartier.</p>
+          <div class="money"><span>💰</span><div><strong id="money">0</strong><small>pièces</small></div></div>
+          <button id="bakeButton" class="primary-button">🍞 Cuire une miche <span>+<b id="clickValue">1</b></span></button>
+        </div><div class="bakery-art"><div class="sun"></div><div class="shop-sign">LE FOURNIL<br><b>✦ DORÉ ✦</b></div><div class="shop"><div class="awning"></div><div class="window">🥖 🥐</div><div class="door"></div></div><div class="plant">🌿</div></div>
+      </section>
+      <section class="quick-stats"><div class="stat-card"><span>🥖</span><div><small>Ventes totales</small><b id="totalBaked">0</b></div></div><div class="stat-card"><span>📈</span><div><small>Revenu / seconde</small><b id="perSecond">0</b></div></div><div class="stat-card"><span>👥</span><div><small>Clients servis</small><b id="customers">0</b></div></div></section>
+      <nav class="tabs"><button class="tab active" data-tab="shop">🏪 Boutique</button><button class="tab" data-tab="recipes">📖 Recettes</button><button class="tab" data-tab="goals">🎯 Objectifs</button><button class="tab" data-tab="upgrades">✨ Améliorations</button></nav>
+      <section id="shop" class="tab-content active"><div class="section-heading"><div><span class="eyebrow">TON ÉQUIPE</span><h2>La boutique</h2></div><span class="section-note">Embauche, produis, prospère.</span></div><div id="shopList" class="card-grid"></div></section>
+      <section id="recipes" class="tab-content"><div class="section-heading"><div><span class="eyebrow">LE CARNET DU BOULANGER</span><h2>Recettes</h2></div><span class="section-note">Débloque de nouvelles douceurs.</span></div><div id="recipeList" class="card-grid"></div></section>
+      <section id="goals" class="tab-content"><div class="section-heading"><div><span class="eyebrow">PETITS PAS, GRAND FOURNIL</span><h2>Objectifs</h2></div><span class="section-note">Chaque étape rapporte une récompense.</span></div><div id="goalList" class="card-grid"></div></section>
+      <section id="upgrades" class="tab-content"><div class="section-heading"><div><span class="eyebrow">UN FOURNIL PLUS EFFICACE</span><h2>Améliorations</h2></div><span class="section-note">Investis dans ton savoir-faire.</span></div><div id="upgradeList" class="card-grid"></div></section>
+    </main>
+    <footer><span>🥐 Le Fournil Doré</span><span>Sauvegarde automatique • Bonne fournée !</span><button id="resetButton" class="reset-button">Réinitialiser</button></footer>
+  </div>
+  <div id="toast" class="toast"></div><script src="game.js"></script>
+</body></html>
